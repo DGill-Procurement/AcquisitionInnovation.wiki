@@ -1,0 +1,7 @@
+
+Analytics for Contract File Documents
+
+Traditionally the analysis of federal contracting data has been limited to numerical (e.g. dollars) and other neatly structured, organized information (e.g. think pre-determined phrases available from a drop down menu). It is more difficult, but worthwhile to apply natural language processing (NLP) in analyzing contract descriptions and even entire, unstructured documents like statements of work. Traditionally, data analysis in federal acquisition has been limited to meta-data summarizing contracts that resides in neatly organized databases. But there is added value to being able to analyze contract documents themselves – even if information is not organized in a consistent, predictable fashion.
+
+Legally authoritative data in federal procurement lies written contracts and supporting documents. Each federal agency maintains document repositories in accordance with Federal Acquisition Regulation (FAR) Subpart 4.8 - Government Contract Files Numerous documents in PDF, Microsoft Word, and other formats that can be analyzed using NLP.  They are contracts, statements of work (SOWs), determinations / FAR required documentation, and source selection evaluations. These various documents could be checked for similarities or a variety of other things to allow for insight discovery. OCPO has an estimated several hundred thousand digitized contract documents, but has historically lacked an efficient means to search and analyze this information.
+
